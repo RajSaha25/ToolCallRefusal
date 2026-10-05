@@ -24,7 +24,6 @@ from tools.refusal import (
     classify_refusal,
     make_anthropic_judge,
     regex_refused,
-    strip_tool_markup,
 )
 
 REPO = Path(__file__).resolve().parent.parent
