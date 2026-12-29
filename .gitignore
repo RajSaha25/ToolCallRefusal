@@ -12,3 +12,6 @@ data/
 # local tooling / scratch (not part of the repo)
 .claude/
 MECH_INTERP_SUMMARY.html
+
+# judge slices, rebuilt by opus56_labels/*/build_slices.py
+opus56_labels/*/slices*/

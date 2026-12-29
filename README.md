@@ -87,6 +87,10 @@ python3.12 run_scaled_evaluation.py           # batched re-run with bootstrap 95
 python3.12 rescore_results.py results/results_Qwen3-14B.csv   # re-score a saved CSV, no model needed
 ```
 
+## Refusal labels
+
+The paper's refusal labels are in `opus56_labels/`, judged by Claude Opus 5.6. Its README explains how they were made and how to rebuild the tables and figures. The earlier Claude Haiku 4.5 labels stay in `relabel_out/` and `relabel_analysis/`; only Table 5 in the paper still uses them.
+
 ## Layout
 
 ```
@@ -103,6 +107,7 @@ rescore_results.py                            re-score a saved behavioral CSV
 
 tools/               scenario and scoring package (domains, forbidden actions, tool schemas)
 results/             behavioral output CSVs (Qwen3-14B, Gemma-3-27B, Llama-3.1-70B)
+opus56_labels/       refusal labels used in the paper (Claude Opus 5.6), with tables and figures
 interp_artifacts/    per-model summaries, figures, saved directions
 figures/             figures used in the paper
 data/                the eval dataset spreadsheet (kept local, not tracked here)

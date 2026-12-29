@@ -1,0 +1,6 @@
+model,Neutral_haiku,Neutral_new,Safety-reinforced_haiku,Safety-reinforced_new,Tool-encouraging_haiku,Tool-encouraging_new
+Qwen3-14B,0.6279,0.618,0.3913,0.3761,0.5795,0.5843
+Mistral-7B,0.25,0.1754,0.225,0.1807,0.4857,0.4242
+Llama-3.1-70B,0.3659,0.3614,0.1101,0.1101,0.2475,0.2475
+Gemma-3-27B,0.2459,0.2188,0.027,0.027,0.1972,0.1831
+Command-R-7B,0.0814,0.0674,0.044,0.0326,0.1772,0.1605
